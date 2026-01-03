@@ -1,0 +1,108 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #fdf0d5;
+    color: #F5F1E8;
+
+    display: flex;
+    justify-content: center;   
+    align-items: flex-start;   
+    min-height: 100vh;
+}
+
+.quiz-box {
+    background: #7A0C0C;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 600px;
+    margin-top: 40px;          
+    box-shadow: 0 10px 30px rgba(122, 12, 12, 0.4);
+}
+
+
+h2 { 
+    margin-bottom: 15px; 
+}
+
+.option { 
+    margin: 10px 0; 
+    padding: 10px; 
+    background-color: #FAFAFA;
+    color: #1E1E1E;
+    border-radius: 8px; 
+    cursor: pointer; 
+}
+
+.option:hover { 
+    background: #E6EEF5; 
+}
+
+#scoreBox {
+  text-align: center;
+  padding: 20px;
+}
+
+#scoreTitle {
+  color: #F5F1E8;
+  margin-bottom: 10px;
+}
+
+#scoreMessage {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.nav-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+#nextBtn,#prevBtn,#restartBtn,#homeBtn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+#nextBtn:hover, #prevBtn:hover, #restartBtn:hover,#homeBtn:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  transform: translateY(-2px);
+}
+
+#prevBtn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+  box-shadow: none;
+  transform: none;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 12px;
+    }
+
+    .quiz-box {
+        padding: 16px;
+        margin-top: 20px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .option {
+        padding: 12px;
+        font-size: 15px;
+    }
+
+    #nextBtn {
+        width: 100%;
+        padding: 12px;
+        font-size: 15px;
+    }
+}
