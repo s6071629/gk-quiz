@@ -59,6 +59,23 @@ h2 {
   gap: 12px;
 }
 
+.nav-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.nav-buttons button {
+  flex: 1;                 
+  max-width: 160px;        
+  padding: 12px 0;
+  font-size: 1rem;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
 #nextBtn,#prevBtn,#restartBtn,#homeBtn {
   margin-top: 20px;
   padding: 10px 20px;
